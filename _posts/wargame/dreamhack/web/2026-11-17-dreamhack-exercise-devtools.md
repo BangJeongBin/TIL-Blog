@@ -9,7 +9,7 @@ pin: false
 math: true
 mermaid: false
 image:
- path: https://bangjeongbin.github.io/TIL-Blog/assets/img/posts/common/baekjoon-logo.png
+ path: https://bangjeongbin.github.io/TIL-Blog/assets/img/posts/common/dreamhack-logo.png
  alt: DreamHack
 ---
 > **[문제 바로가기](https://dreamhack.io/wargame/challenges/3197)**
