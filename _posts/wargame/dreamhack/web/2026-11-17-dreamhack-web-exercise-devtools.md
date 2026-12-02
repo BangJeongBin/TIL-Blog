@@ -1,9 +1,9 @@
 ---
 title: "[DreamHack] Exercise: DevTools"
-description: "[DreamHack] (#Web) Exercise: DevTools 문제 풀이"
+description: "[DreamHack] (#Web) \"Exercise: DevTools\" 문제 풀이"
 author: bin
 date: 2026-11-17 09:00:00 +0800
-categories: [Wargame, DreamHack, web]
+categories: [Wargame, DreamHack, DH-Web]
 tags: [Wargame, DreamHack, Web]
 pin: false
 math: true
