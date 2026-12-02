@@ -4,7 +4,7 @@
   <id>http://localhost:4000/</id>
   <title>TIL-Blog</title>
   <subtitle>하나하나하나</subtitle>
-  <updated>2026-12-02T14:45:51+09:00</updated>
+  <updated>2026-12-02T15:32:42+09:00</updated>
   <author>
     <name>BangJeongBin</name>
     <uri>http://localhost:4000/</uri>
@@ -46,6 +46,34 @@
 
   
   <entry>
+    <title>[DreamHack] Base64</title>
+    <link href="http://localhost:4000/posts/dreamhack-crypto-base64/" rel="alternate" type="text/html" title="[DreamHack] Base64" />
+    <published>2026-11-19T10:00:00+09:00</published>
+  
+    <updated>2026-11-19T10:00:00+09:00</updated>
+  
+    <id>http://localhost:4000/posts/dreamhack-crypto-base64/</id>
+    <content type="text/html" src="http://localhost:4000/posts/dreamhack-crypto-base64/" />
+    <author>
+      <name>bin</name>
+    </author>
+
+  
+    
+    <category term="Wargame" />
+    
+    <category term="DreamHack" />
+    
+    <category term="DH-Crypto" />
+    
+  
+
+  <summary>[DreamHack] (#Crypto) "Base64" 문제 풀이</summary>
+
+  </entry>
+
+  
+  <entry>
     <title>[DreamHack] Matryoshka</title>
     <link href="http://localhost:4000/posts/dreamhack-misc-matryoshka/" rel="alternate" type="text/html" title="[DreamHack] Matryoshka" />
     <published>2026-11-18T10:00:00+09:00</published>
@@ -78,7 +106,7 @@
     <link href="http://localhost:4000/posts/dreamhack-web-exercise-devtools/" rel="alternate" type="text/html" title="[DreamHack] Exercise: DevTools" />
     <published>2026-11-17T10:00:00+09:00</published>
   
-    <updated>2026-11-17T10:00:00+09:00</updated>
+    <updated>2026-12-02T14:48:29+09:00</updated>
   
     <id>http://localhost:4000/posts/dreamhack-web-exercise-devtools/</id>
     <content type="text/html" src="http://localhost:4000/posts/dreamhack-web-exercise-devtools/" />
@@ -92,11 +120,11 @@
     
     <category term="DreamHack" />
     
-    <category term="web" />
+    <category term="DH-Web" />
     
   
 
-  <summary>[DreamHack] (#Web) Exercise: DevTools 문제 풀이</summary>
+  <summary>[DreamHack] (#Web) "Exercise: DevTools" 문제 풀이</summary>
 
   </entry>
 
@@ -123,32 +151,6 @@
   
 
   <summary>46주차의 IT보안 키워드는 "에이전트형 공격 도구, 관리 평면 집중 공격, AI 서비스 공급망 노출, 법 집행 공조”으로 요약됩니다.</summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>2026년 46주차 IT 뉴스 분석 보고서</title>
-    <link href="http://localhost:4000/posts/202646-it-issue-report/" rel="alternate" type="text/html" title="2026년 46주차 IT 뉴스 분석 보고서" />
-    <published>2026-11-15T10:00:00+09:00</published>
-  
-    <updated>2026-11-15T10:00:00+09:00</updated>
-  
-    <id>http://localhost:4000/posts/202646-it-issue-report/</id>
-    <content type="text/html" src="http://localhost:4000/posts/202646-it-issue-report/" />
-    <author>
-      <name>bin</name>
-    </author>
-
-  
-    
-    <category term="NEWS" />
-    
-    <category term="IT" />
-    
-  
-
-  <summary>46주차의 IT 키워드는 “AI 인프라 지배구조 리스크, 클라우드 단일 장애점, 에이전트 접근 통제, 원격관리 플랫폼 공격” 으로 요약됩니다.</summary>
 
   </entry>
 

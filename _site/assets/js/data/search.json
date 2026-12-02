@@ -10,6 +10,15 @@
   },
   
   {
+    "title": "[DreamHack] Base64",
+    "url": "/posts/dreamhack-crypto-base64/",
+    "categories": "Wargame, DreamHack, DH-Crypto",
+    "tags": "Wargame, DreamHack, Crypto",
+    "date": "2026-11-19 10:00:00 +0900",
+    "content": "[DreamHack] (#Crypto) \"Base64\" 문제 풀이"
+  },
+  
+  {
     "title": "[DreamHack] Matryoshka",
     "url": "/posts/dreamhack-misc-matryoshka/",
     "categories": "Wargame, DreamHack, DH-Misc",
@@ -21,10 +30,10 @@
   {
     "title": "[DreamHack] Exercise: DevTools",
     "url": "/posts/dreamhack-web-exercise-devtools/",
-    "categories": "Wargame, DreamHack, web",
+    "categories": "Wargame, DreamHack, DH-Web",
     "tags": "Wargame, DreamHack, Web",
     "date": "2026-11-17 10:00:00 +0900",
-    "content": "[DreamHack] (#Web) Exercise: DevTools 문제 풀이"
+    "content": "[DreamHack] (#Web) \"Exercise: DevTools\" 문제 풀이"
   },
   
   {
