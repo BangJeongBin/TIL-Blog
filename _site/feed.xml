@@ -4,7 +4,7 @@
   <id>http://localhost:4000/</id>
   <title>TIL-Blog</title>
   <subtitle>하나하나하나</subtitle>
-  <updated>2026-12-01T22:34:24+09:00</updated>
+  <updated>2026-12-02T14:45:51+09:00</updated>
   <author>
     <name>BangJeongBin</name>
     <uri>http://localhost:4000/</uri>
@@ -46,14 +46,42 @@
 
   
   <entry>
+    <title>[DreamHack] Matryoshka</title>
+    <link href="http://localhost:4000/posts/dreamhack-misc-matryoshka/" rel="alternate" type="text/html" title="[DreamHack] Matryoshka" />
+    <published>2026-11-18T10:00:00+09:00</published>
+  
+    <updated>2026-11-18T10:00:00+09:00</updated>
+  
+    <id>http://localhost:4000/posts/dreamhack-misc-matryoshka/</id>
+    <content type="text/html" src="http://localhost:4000/posts/dreamhack-misc-matryoshka/" />
+    <author>
+      <name>bin</name>
+    </author>
+
+  
+    
+    <category term="Wargame" />
+    
+    <category term="DreamHack" />
+    
+    <category term="DH-Misc" />
+    
+  
+
+  <summary>[DreamHack] (#Misc) "Matryoshka" 문제 풀이</summary>
+
+  </entry>
+
+  
+  <entry>
     <title>[DreamHack] Exercise: DevTools</title>
-    <link href="http://localhost:4000/posts/dreamhack-exercise-devtools/" rel="alternate" type="text/html" title="[DreamHack] Exercise: DevTools" />
+    <link href="http://localhost:4000/posts/dreamhack-web-exercise-devtools/" rel="alternate" type="text/html" title="[DreamHack] Exercise: DevTools" />
     <published>2026-11-17T10:00:00+09:00</published>
   
     <updated>2026-11-17T10:00:00+09:00</updated>
   
-    <id>http://localhost:4000/posts/dreamhack-exercise-devtools/</id>
-    <content type="text/html" src="http://localhost:4000/posts/dreamhack-exercise-devtools/" />
+    <id>http://localhost:4000/posts/dreamhack-web-exercise-devtools/</id>
+    <content type="text/html" src="http://localhost:4000/posts/dreamhack-web-exercise-devtools/" />
     <author>
       <name>bin</name>
     </author>
@@ -121,32 +149,6 @@
   
 
   <summary>46주차의 IT 키워드는 “AI 인프라 지배구조 리스크, 클라우드 단일 장애점, 에이전트 접근 통제, 원격관리 플랫폼 공격” 으로 요약됩니다.</summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>2026년 45주차 IT보안 뉴스 분석 보고서</title>
-    <link href="http://localhost:4000/posts/202645-security-issue-report/" rel="alternate" type="text/html" title="2026년 45주차 IT보안 뉴스 분석 보고서" />
-    <published>2026-11-08T10:00:00+09:00</published>
-  
-    <updated>2026-11-08T10:00:00+09:00</updated>
-  
-    <id>http://localhost:4000/posts/202645-security-issue-report/</id>
-    <content type="text/html" src="http://localhost:4000/posts/202645-security-issue-report/" />
-    <author>
-      <name>bin</name>
-    </author>
-
-  
-    
-    <category term="NEWS" />
-    
-    <category term="Security" />
-    
-  
-
-  <summary>45주차의 IT보안 키워드는 "공개 후 악용 시간 단위화, 신뢰 경로 공급망 침해, 콜드체인 OT 공격, 에이전트 공격 도구 노출”으로 요약됩니다.</summary>
 
   </entry>
 

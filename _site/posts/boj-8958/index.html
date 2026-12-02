@@ -49,7 +49,7 @@
 <meta name="twitter:site" content="@BangJeongBin" />
 <meta name="twitter:creator" content="@Jeongbin Bang" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jeongbin Bang","url":"https://github.com/BangJeongBin"},"dateModified":"2025-06-08T10:00:00+09:00","datePublished":"2025-06-08T10:00:00+09:00","description":"Baekjoon Online Judge 8958(Java 11) [OX퀴즈] 문제 풀이","headline":"[BOJ 8958] OX퀴즈","image":{"alt":"Baekjoon Online Judge","url":"https://bangjeongbin.github.io/TIL-Blog/assets/img/posts/common/baekjoon-logo.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/posts/boj-8958/"},"url":"http://localhost:4000/posts/boj-8958/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jeongbin Bang","url":"https://github.com/BangJeongBin"},"dateModified":"2026-12-01T23:06:44+09:00","datePublished":"2025-06-08T10:00:00+09:00","description":"Baekjoon Online Judge 8958(Java 11) [OX퀴즈] 문제 풀이","headline":"[BOJ 8958] OX퀴즈","image":{"alt":"Baekjoon Online Judge","url":"https://bangjeongbin.github.io/TIL-Blog/assets/img/posts/common/baekjoon-logo.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/posts/boj-8958/"},"url":"http://localhost:4000/posts/boj-8958/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -816,6 +816,29 @@
 
       <!-- lastmod date -->
       
+        <span>
+          Updated
+          <!--
+  Date format snippet
+  See: ${JS_ROOT}/utils/locale-dateime.js
+-->
+
+
+
+
+<time
+  
+  data-ts="1796134004"
+  data-df="ll"
+  
+    data-bs-toggle="tooltip" data-bs-placement="bottom"
+  
+>
+  Dec  1, 2026
+</time>
+
+        </span>
+      
 
       
         
@@ -881,7 +904,9 @@
   
 
   <div class="content">
-    <p><a href="https://www.acmicpc.net/problem/8958">-&gt; 문제 바로가기</a></p>
+    <blockquote class="prompt-tip">
+  <p><strong><a href="https://www.acmicpc.net/problem/8958">문제 바로가기</a></strong></p>
+</blockquote>
 
 <p><br />
 <br /></p>
@@ -909,6 +934,8 @@
   </tbody>
 </table></div>
 
+<p><br /></p>
+
 <h2 id="문제"><span class="me-2">문제</span><a href="#문제" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h2>
 <hr />
 <ul>
@@ -919,7 +946,8 @@
   <li>OX퀴즈의 결과가 주어졌을 때, 점수를 구하는 프로그램을 작성하시오..</li>
 </ul>
 
-<p><br /></p>
+<p><br />
+<br /></p>
 
 <h3 id="입력"><span class="me-2">입력</span><a href="#입력" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h3>
 <hr />
@@ -927,7 +955,8 @@
   <li>첫째 줄에 테스트 케이스의 개수가 주어진다. 각 테스트 케이스는 한 줄로 이루어져 있고, 길이가 0보다 크고 80보다 작은 문자열이 주어진다. 문자열은 O와 X만으로 이루어져 있다.</li>
 </ul>
 
-<p><br /></p>
+<p><br />
+<br /></p>
 
 <h3 id="출력"><span class="me-2">출력</span><a href="#출력" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h3>
 <hr />
@@ -935,7 +964,8 @@
   <li>각 테스트 케이스마다 점수를 출력한다.</li>
 </ul>
 
-<p><br /></p>
+<p><br />
+<br /></p>
 
 <h3 id="예제"><span class="me-2">예제</span><a href="#예제" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h3>
 <hr />
@@ -973,7 +1003,8 @@ OOOOXOOOOXOOOOX
 30
 </pre></td></tr></tbody></table></code></div></div>
 
-<p><br /></p>
+<p><br />
+<br /></p>
 
 <h3 id="출처"><span class="me-2">출처</span><a href="#출처" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h3>
 <hr />
@@ -986,7 +1017,8 @@ OOOOXOOOOXOOOOX
   </li>
 </ul>
 
-<p><br /></p>
+<p><br />
+<br /></p>
 
 <h3 id="알고리즘-분류"><span class="me-2">알고리즘 분류</span><a href="#알고리즘-분류" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h3>
 <hr />
@@ -1000,13 +1032,14 @@ OOOOXOOOOXOOOOX
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
 <br /></p>
 
 <h2 id="제출"><span class="me-2">제출</span><a href="#제출" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h2>
 <hr />
-
-<p><br /></p>
-
 <h3 id="내-제출"><span class="me-2">내 제출</span><a href="#내-제출" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h3>
 <hr />
 <div class="language-java highlighter-rouge"><div class="code-header">
@@ -1108,7 +1141,11 @@ OOOOXOOOOXOOOOX
   </tbody>
 </table></div>
 
-<p><br /></p>
+<p><br />
+<br />
+<br />
+<br />
+<br /></p>
 
 <h2 id="reference"><span class="me-2">Reference</span><a href="#reference" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h2>
 <hr />
@@ -1247,35 +1284,35 @@ OOOOXOOOOXOOOOX
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/others-ubuntu-terminal-shortcut-error/">Ubuntu 터미널 단축키 장애 해결</a>
+          <a href="/posts/boj-11718/">[BOJ 11718] 그대로 출력하기</a>
         </li>
       
         
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/boj-14681/">[BOJ 14681] 사분면 고르기</a>
+          <a href="/posts/boj-9086/">[BOJ 9086] 문자열</a>
         </li>
       
         
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/boj-10952/">[BOJ 10952] A+B - 5</a>
+          <a href="/posts/boj-15964/">[BOJ 15964] 이상한 기호</a>
         </li>
       
         
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/boj-15552/">[BOJ 15552] 빠른 A+B</a>
+          <a href="/posts/boj-2475/">[BOJ 2475] 검증수</a>
         </li>
       
         
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/boj-10871/">[BOJ 10871] X보다 작은 수</a>
+          <a href="/posts/boj-2338/">[BOJ 2338] 긴자리 계산</a>
         </li>
       
     </ul>
@@ -1563,154 +1600,6 @@ OOOOXOOOOXOOOOX
     
     
     
-      
-        
-        
-
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-      
-        
-        
-
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
   
     
     
@@ -1845,170 +1734,10 @@ OOOOXOOOOXOOOOX
     
     
     
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
       
         
         
 
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
   
     
     
@@ -2178,10 +1907,338 @@ OOOOXOOOOXOOOOX
     
     
     
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
       
         
         
 
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+      
+        
+        
+
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+      
+        
+        
+
+  
+    
+    
+    
+    
   
     
     
@@ -4464,154 +4521,6 @@ OOOOXOOOOXOOOOX
     
     
     
-      
-        
-        
-
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-      
-        
-        
-
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
   
     
     
@@ -4746,170 +4655,10 @@ OOOOXOOOOXOOOOX
     
     
     
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
       
         
         
 
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
-  
-    
-    
-    
-    
   
     
     
@@ -5079,10 +4828,338 @@ OOOOXOOOOXOOOOX
     
     
     
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
       
         
         
 
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+      
+        
+        
+
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+      
+        
+        
+
+  
+    
+    
+    
+    
   
     
     
