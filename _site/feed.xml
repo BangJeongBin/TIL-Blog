@@ -4,7 +4,7 @@
   <id>http://localhost:4000/</id>
   <title>TIL-Blog</title>
   <subtitle>하나하나하나</subtitle>
-  <updated>2026-12-02T15:32:42+09:00</updated>
+  <updated>2026-12-06T21:19:08+09:00</updated>
   <author>
     <name>BangJeongBin</name>
     <uri>http://localhost:4000/</uri>
@@ -17,6 +17,34 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>[DreamHack] phpreg</title>
+    <link href="http://localhost:4000/posts/dreamhack-web-phpreg/" rel="alternate" type="text/html" title="[DreamHack] phpreg" />
+    <published>2026-11-21T10:00:00+09:00</published>
+  
+    <updated>2026-11-21T10:00:00+09:00</updated>
+  
+    <id>http://localhost:4000/posts/dreamhack-web-phpreg/</id>
+    <content type="text/html" src="http://localhost:4000/posts/dreamhack-web-phpreg/" />
+    <author>
+      <name>bin</name>
+    </author>
+
+  
+    
+    <category term="Wargame" />
+    
+    <category term="DreamHack" />
+    
+    <category term="DH-Web" />
+    
+  
+
+  <summary>[DreamHack] (#Web) "phpreg" 문제 풀이</summary>
+
+  </entry>
 
   
   <entry>
@@ -41,6 +69,34 @@
   
 
   <summary>[Book] "어디에나 있고 무엇이든 하는 알고리즘 이야기" 리뷰</summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>[DreamHack] dreamhack-tools-cyberchef</title>
+    <link href="http://localhost:4000/posts/dreamhack-misc-dreamhack-tools-cyberchef/" rel="alternate" type="text/html" title="[DreamHack] dreamhack-tools-cyberchef" />
+    <published>2026-11-20T10:00:00+09:00</published>
+  
+    <updated>2026-12-06T19:22:41+09:00</updated>
+  
+    <id>http://localhost:4000/posts/dreamhack-misc-dreamhack-tools-cyberchef/</id>
+    <content type="text/html" src="http://localhost:4000/posts/dreamhack-misc-dreamhack-tools-cyberchef/" />
+    <author>
+      <name>bin</name>
+    </author>
+
+  
+    
+    <category term="Wargame" />
+    
+    <category term="DreamHack" />
+    
+    <category term="DH-Misc" />
+    
+  
+
+  <summary>[DreamHack] (#Misc) "dreamhack-tools-cyberchef" 문제 풀이</summary>
 
   </entry>
 
@@ -97,60 +153,6 @@
   
 
   <summary>[DreamHack] (#Misc) "Matryoshka" 문제 풀이</summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>[DreamHack] Exercise: DevTools</title>
-    <link href="http://localhost:4000/posts/dreamhack-web-exercise-devtools/" rel="alternate" type="text/html" title="[DreamHack] Exercise: DevTools" />
-    <published>2026-11-17T10:00:00+09:00</published>
-  
-    <updated>2026-12-02T14:48:29+09:00</updated>
-  
-    <id>http://localhost:4000/posts/dreamhack-web-exercise-devtools/</id>
-    <content type="text/html" src="http://localhost:4000/posts/dreamhack-web-exercise-devtools/" />
-    <author>
-      <name>bin</name>
-    </author>
-
-  
-    
-    <category term="Wargame" />
-    
-    <category term="DreamHack" />
-    
-    <category term="DH-Web" />
-    
-  
-
-  <summary>[DreamHack] (#Web) "Exercise: DevTools" 문제 풀이</summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>2026년 46주차 IT보안 뉴스 분석 보고서</title>
-    <link href="http://localhost:4000/posts/202646-security-issue-report/" rel="alternate" type="text/html" title="2026년 46주차 IT보안 뉴스 분석 보고서" />
-    <published>2026-11-15T10:00:00+09:00</published>
-  
-    <updated>2026-11-15T10:00:00+09:00</updated>
-  
-    <id>http://localhost:4000/posts/202646-security-issue-report/</id>
-    <content type="text/html" src="http://localhost:4000/posts/202646-security-issue-report/" />
-    <author>
-      <name>bin</name>
-    </author>
-
-  
-    
-    <category term="NEWS" />
-    
-    <category term="Security" />
-    
-  
-
-  <summary>46주차의 IT보안 키워드는 "에이전트형 공격 도구, 관리 평면 집중 공격, AI 서비스 공급망 노출, 법 집행 공조”으로 요약됩니다.</summary>
 
   </entry>
 

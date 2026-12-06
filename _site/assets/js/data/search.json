@@ -1,12 +1,30 @@
 [
   
   {
+    "title": "[DreamHack] phpreg",
+    "url": "/posts/dreamhack-web-phpreg/",
+    "categories": "Wargame, DreamHack, DH-Web",
+    "tags": "Wargame, DreamHack, Web",
+    "date": "2026-11-21 10:00:00 +0900",
+    "content": "[DreamHack] (#Web) \"phpreg\" 문제 풀이"
+  },
+  
+  {
     "title": "[Book] \"어디에나 있고 무엇이든 하는 알고리즘 이야기\" Review",
     "url": "/posts/review-book-algorithms-that-are-everywhere-and-do-anything/",
     "categories": "Review, Book",
     "tags": "",
     "date": "2026-11-21 10:00:00 +0900",
     "content": "[Book] \"어디에나 있고 무엇이든 하는 알고리즘 이야기\" 리뷰"
+  },
+  
+  {
+    "title": "[DreamHack] dreamhack-tools-cyberchef",
+    "url": "/posts/dreamhack-misc-dreamhack-tools-cyberchef/",
+    "categories": "Wargame, DreamHack, DH-Misc",
+    "tags": "Wargame, DreamHack, Misc",
+    "date": "2026-11-20 10:00:00 +0900",
+    "content": "[DreamHack] (#Misc) \"dreamhack-tools-cyberchef\" 문제 풀이"
   },
   
   {
