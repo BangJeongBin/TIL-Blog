@@ -72,11 +72,11 @@ Step 2에서 `system()` 함수를 이용하여 플래그를 획득하세요.
 
 - `index.php`    
 ```php
-<form method="post" action="/step2.php">
-	  <input type="text" placeholder="Nickname" name="input1">
-	  <input type="text" placeholder="Password" name="input2">
-	  <input type="submit" value="제출">
-</form>
+//<form method="post" action="/step2.php">
+// 	  <input type="text" placeholder="Nickname" name="input1">
+// 	  <input type="text" placeholder="Password" name="input2">
+// 	  <input type="submit" value="제출">
+// </form>
 ```
 
 <br>
