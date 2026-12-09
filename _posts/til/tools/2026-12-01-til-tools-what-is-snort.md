@@ -88,6 +88,8 @@ _Rule Signature[^3]_
 
 Snort의 Rule Signature는 **룰 헤더(Rule Header)**와 **룰 옵션(Rule Option)** 두 부분으로 구성된다.
 
+<br>
+
 - **Rule Header (Rule Tree Node)**
 	- 처리 방식(Action), 프로토콜, 출발지 IP와 포트, 방향 연산자, 목적지 IP와 포트를 적용
 	
@@ -102,6 +104,8 @@ Snort의 Rule Signature는 **룰 헤더(Rule Header)**와 **룰 옵션(Rule Opti
 #### Action
 ---
 탐지 시 수행할 동작을 지정
+
+<br>
 
 - `alert`
 	- 로그를 남기고 경고를 발생시킨다.
@@ -129,6 +133,8 @@ Snort의 Rule Signature는 **룰 헤더(Rule Header)**와 **룰 옵션(Rule Opti
 ---
 탐지 할 프로토콜의 종류를 정의
 
+<br>
+
 - `tcp`
 	- TCP 탐지
 	
@@ -150,6 +156,8 @@ Snort의 Rule Signature는 **룰 헤더(Rule Header)**와 **룰 옵션(Rule Opti
 #### Source / Destination IP
 ---
 패킷을 보내는 출발지 / 목적지 IP 주소를 지정
+
+<br>
 
 - `any`
 	- 모든 IP 주소
@@ -175,6 +183,8 @@ Snort의 Rule Signature는 **룰 헤더(Rule Header)**와 **룰 옵션(Rule Opti
 ####  Source / Destination Port
 ---
 패킷을 보내는 출발지 / 목적지 포트 번호를 지정
+
+<br>
 
 - `any`
 	- 모든 Port 주소
@@ -204,6 +214,8 @@ Snort의 Rule Signature는 **룰 헤더(Rule Header)**와 **룰 옵션(Rule Opti
 ---
 방향 연산자는 규칙이 적용되어야 하는 트래픽의 방향을 나타냄
 
+<br>
+
 - `->`
 	- 단방향, 왼쪽에는 Source 정보를 오른쪽에는 Destination 정보를 작성
 	
@@ -218,6 +230,8 @@ Snort의 Rule Signature는 **룰 헤더(Rule Header)**와 **룰 옵션(Rule Opti
 #### General Rule Options
 ---
 General은 패킷의 내용을 검사하는 조건이라기보다, 탐지 규칙에 대한 설명과 식별 정보를 지정하는 옵션이다.
+
+<br>
 
 - `msg`
 	- 규칙이 일치했을 때 출력할 경고 메시지
@@ -258,6 +272,8 @@ General은 패킷의 내용을 검사하는 조건이라기보다, 탐지 규칙
 #### Payload Detection Rule Options
 ---
 Payload는 패킷의 데이터 영역을 검사한다. 예를 들어 HTTP 요청에 포함된 SQL Injection 문자열, 악성 명령어, 파일 내용 등을 탐지할 때 사용함
+
+<br>
 
 ##### Content 검사 및 검색 위치 지정
 ---
@@ -394,6 +410,8 @@ Payload는 패킷의 데이터 영역을 검사한다. 예를 들어 HTTP 요청
 ---
 사실 HTTP는 General, Payload와 같은 최상위 분류가 아니라 Payload Detection에 속하는 세부 옵션 그룹으로 HTTP Inspector가 HTTP 요청과 응답을 분석하고, URI, Header, Cookie, Body 등의 영역을 별도 버퍼로 분리한다. 이를 통해 특정 영역만 선택하여 검사할 수 있다.
 
+<br>
+
 ##### HTTP Sticky Buffer
 ---
 - `http_uri`
@@ -499,6 +517,8 @@ Payload는 패킷의 데이터 영역을 검사한다. 예를 들어 HTTP 요청
 #### Non-Payload Detection Rule Options
 ---
 패킷의 데이터 영역이 아닌 헤더 정보와 네트워크 세션 상태 등을 검사
+
+<br>
 
 ##### IP Header Options
 ---
@@ -642,6 +662,8 @@ Payload는 패킷의 데이터 영역을 검사한다. 예를 들어 HTTP 요청
 ---
 탐지 조건이 충족된 이후 수행하는 동작을 지정
 
+<br>
+
 - `detection_filter`
 	- 지정된 시간 동안 특정 횟수 이상 규칙이 일치해야 이벤트 발생
 	
@@ -663,6 +685,7 @@ Payload는 패킷의 데이터 영역을 검사한다. 예를 들어 HTTP 요청
 <br>
 
 ## Reference
+---
 - [Snort - 03. Snort Rule 구조](https://net123.tistory.com/579)
 - [Snort / Snort Rule Signature ( Snort 개요 / Snort 기능 / Snort Rule )](https://maker5587.tistory.com/24)
 - [[네트워크] Snort와 Suricata에 대하여, 그리고 Snort Rule 필수 사용법](https://yesxyz.kr/comparison-with-snort-and-suricata/)
