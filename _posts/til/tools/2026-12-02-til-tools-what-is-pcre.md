@@ -4,7 +4,7 @@ description: 정규표현식(Regex)의 구현체인 PCRE(Perl Compatible Regular
 author: bin
 date: 2026-12-02 09:00:00 +0800
 categories: [TIL, Tools]
-tags: [Tools, Snort, Snort Rule]
+tags: [Tools, Regex, PCRE, Snort, Snort Rule]
 pin: false
 math: true
 mermaid: true
