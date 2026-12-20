@@ -4,7 +4,7 @@ description: "[Inflearn] \"모의해킹 취업 준비하는데 알아두면 좋�
 author: bin
 date: 2026-10-01 09:00:00 +0800
 categories: [Review, Online Academy, Inflearn]
-tags: [Pentesting, Job, Interview]
+tags: [Inflearn, Pentesting, Job, Interview]
 pin: false
 math: true
 mermaid: true
@@ -32,7 +32,7 @@ _모의해킹 취업 준비하는데 알아두면 좋은 것[^1]_
 - **강의 링크**: [모의해킹 취업 준비하는데 알아두면 좋은 것](https://www.inflearn.com/course/%EB%AA%A8%EC%9D%98%ED%95%B4%ED%82%B9-%EC%B7%A8%EC%97%85?cid=326610)
 - **강사**: [보안프로젝트](https://www.inflearn.com/users/20967/@boanproject)
 - **카테고리**: 
-	- 보안 · 네트워크 /보안
+	- 보안 · 네트워크 / 보안
 - **태그**: `#모의해킹`
 - **커리쿨럼**: 수업 23개
 - **강의 시간**: 5시간 47분

@@ -3,8 +3,8 @@ title: "[Inflearn] \"외워서 끝내는 네트워크 핵심이론 - 기초\" Re
 description: "[Inflearn] \"외워서 끝내는 네트워크 핵심이론 - 기초\" 리뷰"
 author: bin
 date: 2025-12-25 09:00:00 +0800
-categories: [Review, Online Academy]
-tags: [Network, IP, TCP, OSI7, Protocol]
+categories: [Review, Online Academy, Inflearn]
+tags: [Network, IP, TCP, OSI7, Protocol, Inflearn]
 pin: false
 math: true
 mermaid: true
@@ -92,7 +92,8 @@ TCP/IP에서 HTTP까지! 네트워크에 대한 기본 이론이 부족한 분�
 
 ## Reference
 ---
-본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 [널널한 개발자](https://www.inflearn.com/users/865030/@nullnull8537)에게 있습니다.
+> 본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 **[널널한 개발자](https://www.inflearn.com/users/865030/@nullnull8537)**에게 있습니다.
+{: .prompt-info }
 
 <br>
 

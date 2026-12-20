@@ -3,8 +3,8 @@ title: "[Inflearn] \"Git & GitHub, 원리부터 차근차근 - 근본깃 [기초
 description: "[Inflearn] \"Git & GitHub, 원리부터 차근차근 - 근본깃 [기초편]\" 리뷰"
 author: bin
 date: 2025-11-15 09:00:00 +0800
-categories: [Review, Online Academy]
-tags: [Git, GitHub]
+categories: [Review, Online Academy, Inflearn]
+tags: [Inflearn, Git, GitHub]
 pin: false
 math: true
 mermaid: true
@@ -90,7 +90,8 @@ Git의 본질에 대해 모르고 그냥 사용하던 입장에서 VCS로서의 
 
 ## Reference
 ---
-본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 [geek](https://www.inflearn.com/users/1074764/@geubon)에게 있습니다.
+> 본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 **[geek](https://www.inflearn.com/users/1074764/@geubon)**에게 있습니다.
+{: .prompt-info }
 
 <br>
 

@@ -3,8 +3,8 @@ title: "[Inflearn] \"정보보안 전문가란? 무엇을 하고 어떻게 준�
 description: "[Inflearn] \"정보보안 전문가란? 무엇을 하고 어떻게 준비해야 할까.\" 리뷰"
 author: bin
 date: 2025-11-16 09:00:00 +0800
-categories: [Review, Online Academy]
-tags: [Security]
+categories: [Review, Online Academy, Inflearn]
+tags: [Inflearn, Security]
 pin: false
 math: true
 mermaid: true
@@ -83,7 +83,8 @@ _정보보안 전문가란? 무엇을 하고 어떻게 준비해야 할까.[^1]_
 
 ## Reference
 ---
-본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 [보안프로젝트](https://www.inflearn.com/users/20967/@boanproject)에게 있습니다.
+> 본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 **[보안프로젝트](https://www.inflearn.com/users/20967/@boanproject)**에게 있습니다.
+{: .prompt-info }
 
 <br>
 

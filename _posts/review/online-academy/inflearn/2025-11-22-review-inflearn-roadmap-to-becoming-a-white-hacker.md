@@ -3,8 +3,8 @@ title: "[Inflearn] \"누구도 알려주지 않던 화이트 해커가 되기 �
 description: "[Inflearn] \"누구도 알려주지 않던 화이트 해커가 되기 위한 로드맵 A to Z\" 리뷰"
 author: bin
 date: 2025-11-22 09:00:00 +0800
-categories: [Review, Online Academy]
-tags: [Hacking]
+categories: [Review, Online Academy, Inflearn]
+tags: [Inflearn, White Hat, Hacking, Roadmap]
 pin: false
 math: true
 mermaid: true
@@ -96,7 +96,8 @@ _누구도 알려주지 않던 화이트 해커가 되기 위한 로드맵 A to 
 
 ## Reference
 ---
-본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 [KnockOn](https://www.inflearn.com/users/1256294/@knockon)에게 있습니다.
+> 본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 **[KnockOn](https://www.inflearn.com/users/1256294/@knockon)**에게 있습니다.
+{: .prompt-info }
 
 <br>
 

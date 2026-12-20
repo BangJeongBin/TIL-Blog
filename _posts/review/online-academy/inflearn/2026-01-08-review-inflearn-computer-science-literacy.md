@@ -3,8 +3,8 @@ title: "[Inflearn] \"컴공 문해력: 모든 언어에 통하는 생각의 기�
 description: "[Inflearn] \"컴공 문해력: 모든 언어에 통하는 생각의 기본기\" 리뷰"
 author: bin
 date: 2026-01-08 09:00:00 +0800
-categories: [Review, Online Academy]
-tags: [CS, Basic, Language]
+categories: [Review, Online Academy, Inflearn]
+tags: [Inflearn, CS, Basic, Language]
 pin: false
 math: true
 mermaid: true
@@ -99,7 +99,8 @@ _컴공 문해력: 모든 언어에 통하는 생각의 기본기[^1]_
 
 ## Reference
 ---
-본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 [널널한 개발자](https://www.inflearn.com/users/865030/@nullnull8537)에게 있습니다.
+> 본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 **[널널한 개발자](https://www.inflearn.com/users/865030/@nullnull8537)**에게 있습니다.
+{: .prompt-info }
 
 <br>
 

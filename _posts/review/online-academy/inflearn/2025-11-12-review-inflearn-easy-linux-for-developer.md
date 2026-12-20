@@ -3,8 +3,8 @@ title: "[Inflearn] \"개발자를 위한 쉬운 리눅스\" Review"
 description: "[Inflearn] \"개발자를 위한 쉬운 리눅스\" 리뷰"
 author: bin
 date: 2025-11-12 09:00:00 +0800
-categories: [Review, Online Academy]
-tags: [Linux]
+categories: [Review, Online Academy, Inflearn]
+tags: [Inflearn, Linux]
 pin: false
 math: true
 mermaid: true
@@ -90,7 +90,8 @@ _개발자를 위한 쉬운 리눅스[^1]_
 
 ## Reference
 ---
-본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 [황현우](https://www.inflearn.com/users/1029512/@daintree)에게 있습니다.
+> 본 포스트는 학습 목적으로 작성되었으며, 강의 내용의 저작권은 **[황현우](https://www.inflearn.com/users/1029512/@daintree)**에게 있습니다.
+{: .prompt-info }
 
 <br>
 
